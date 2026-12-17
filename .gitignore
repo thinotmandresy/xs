@@ -2,3 +2,4 @@
 *.out
 .*.sw[a-p]
 .sw[a-p]
+repl

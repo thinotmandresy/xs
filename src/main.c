@@ -6,15 +6,11 @@
 /*   By: thinot.mandresi@gmail.com                  +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/17 11:41:08 by thinotmandres     #+#    #+#             */
-/*   Updated: 2026/12/17 11:53:40 by thinotmandres    ###   ########.fr       */
+/*   Updated: 2026/12/17 12:07:06 by thinotmandres    ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include <unistd.h>
-
-#define FD_STDIN 0
-#define FD_STDOUT 1
-#define FD_STDERR 2
+#include "header.h"
 
 void	ft_putstr_fd(int fd, char *s);
 int		ft_scan(char *buf, int size);
